@@ -1,0 +1,6 @@
+{
+  "name": "SASTRA Four Quadrant e-Content Generator",
+  "description": "University faculty studio for generating strictly grounded Lesson Plans and Four Quadrant e-Content packages with editable DOCX, XLSX, PPTX, and PDF exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
